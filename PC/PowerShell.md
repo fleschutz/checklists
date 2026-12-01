@@ -334,6 +334,6 @@ More Information
 * Tutorials: [https://www.guru99.com/powershell-tutorial.html](https://www.guru99.com/powershell-tutorial.html)
 * Video tutorials: [https://www.youtube.com/results?search_query=PowerShell](https://www.youtube.com/results?search_query=PowerShell)
 * PowerShell Guide: [https://powershellguide.com/PowerShell/Guide](https://powershellguide.com/PowerShell/Guide)
-* FAQ's: [https://github.com/fleschutz/PowerShell/blob/main/docs/FAQ.md](https://github.com/fleschutz/PowerShell/blob/main/docs/FAQ.md)
+* FAQ's: [https://github.com/fleschutz/PowerShell/blob/main/docs/FAQs.md](https://github.com/fleschutz/PowerShell/blob/main/docs/FAQs.md)
 * 600+ sample scripts: [https://github.com/fleschutz/PowerShell](https://github.com/fleschutz/PowerShell)
 * Official PowerShell documentation: [https://docs.microsoft.com/en-us/powershell](https://docs.microsoft.com/en-us/powershell)
